@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Tebak Kata — Level</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-box">
+    <h2 id="level-title">Level 1</h2>
+    <p id="clue">Petunjuk muncul di sini</p>
+
+    <input id="answerInput" placeholder="Ketik jawaban di sini" autocomplete="off">
+
+    <button class="btn purple" id="checkBtn">Cek</button>
+    <button class="btn orange" id="skipBtn">Lewati</button>
+
+    <h3 id="timerDisplay" style="color:#e91e63;margin-top:18px;">Waktu: 30 detik</h3>
+
+    <div id="levelButtons" class="level-buttons"></div>
+
+    <p id="progressText" style="margin-top:12px;">Kemajuan: 0%</p>
+    <div class="progress">
+      <div id="progressBar"></div>
+    </div>
+
+    <a href="home-page.html" class="btn gray" id="backBtn">Kembali ke Beranda</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

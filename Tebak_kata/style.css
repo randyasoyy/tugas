@@ -1,0 +1,73 @@
+:root{
+  --primary:#6246ea;
+  --accent:#ff9800;
+  --bg:#f6f6fb;
+  --muted:#bbb;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, "Segoe UI", Arial;
+  background:var(--bg);
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  min-height:100vh;
+  padding:40px 20px;
+}
+.container, .game-box{
+  background:#fff;
+  width:720px;
+  max-width:95%;
+  border-radius:12px;
+  padding:36px;
+  box-shadow:0 8px 30px rgba(80,80,90,0.08);
+  text-align:center;
+}
+h1{font-size:36px;margin:0 0 10px}
+h2{font-size:28px;margin:0 0 10px}
+p{color:#222;margin:0 0 18px}
+input#answerInput{
+  width:60%;
+  max-width:360px;
+  padding:8px 10px;
+  border:1px solid #ccc;
+  border-radius:6px;
+  display:block;
+  margin:8px auto 14px;
+  font-size:16px;
+}
+.btn{
+  display:block;
+  width:80%;
+  max-width:520px;
+  margin:10px auto;
+  padding:14px;
+  color:#fff;
+  border-radius:8px;
+  text-decoration:none;
+  font-size:18px;
+  border:none;
+  cursor:pointer;
+}
+.btn.blue{background:var(--primary)}
+.btn.green{background:#22a745}
+.btn.orange{background:var(--accent)}
+.btn.purple{background:#6a4bf4}
+.btn.gray{background:#777}
+.level-buttons{margin-top:18px}
+.btn.small{
+  display:inline-block;
+  margin:6px 6px;
+  padding:10px 14px;
+  border-radius:8px;
+  font-weight:600;
+  color:#fff;
+  border:none;
+}
+.btn.small.locked{background:#cfcfcf; color:#666; cursor:not-allowed}
+.btn.small.active{background:var(--primary)}
+.btn.small.opened{background:#444}
+.progress{width:80%;max-width:520px;height:12px;background:#e6e6e6;border-radius:10px;margin:12px auto;overflow:hidden}
+#progressBar{height:100%;width:0%;background:var(--primary);transition:width .4s}
+.level-badge{display:inline-block;padding:6px 10px;border-radius:6px;margin:6px}
